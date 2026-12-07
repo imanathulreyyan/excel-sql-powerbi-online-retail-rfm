@@ -166,7 +166,7 @@ FROM sales GROUP BY customer_id;
 
 ## 📉 Stage 3: Power BI
 
-Files: [`powerbi/Online_Retail_RFM.pbix`](powerbi/Online_Retail_RFM.pbix), [`powerbi/Online_Retail_RFM_Dashboard.pdf`](powerbi/Online_Retail_RFM_Dashboard.pdf) and [`powerbi/Online_Retail_RFM_Dashboard.png`](powerbi/Online_Retail_RFM_Dashboard.png)
+Files: [`powerbi/Online_Retail_RFM.pbix`](powerbi/Online_Retail_RFM.pbix), [`powerbi/Online_Retail_RFM.pdf`](powerbi/Online_Retail_RFM.pdf) and [`powerbi/Online_Retail_RFM_Dashboard.png`](powerbi/Online_Retail_RFM_Dashboard.png)
 
 A one-page dashboard built on `data/customer_segments.csv` (4,337 customers):
 
