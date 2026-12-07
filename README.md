@@ -168,7 +168,7 @@ FROM sales GROUP BY customer_id;
 
 Files: [`powerbi/Online_Retail_RFM.pbix`](powerbi/Online_Retail_RFM.pbix), [`powerbi/Online_Retail_RFM.pdf`](powerbi/Online_Retail_RFM.pdf) and [`powerbi/Online_Retail_RFM_Dashboard.png`](powerbi/Online_Retail_RFM_Dashboard.png)
 
-A one-page dashboard built on `data/customer_segments.csv` (4,337 customers):
+A one-page dashboard built on [`data/customer_segments.csv`](data/customer_segments.csv) (4,337 customers):
 
 - **7 KPI cards:** customers, revenue, average spend, average orders, Champions, At Risk and average recency
 - **Customers by segment** (donut) and **revenue by segment** (bar)
