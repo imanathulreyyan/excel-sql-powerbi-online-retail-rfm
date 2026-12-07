@@ -198,7 +198,7 @@ Revenue % = DIVIDE([Total Revenue], CALCULATE([Total Revenue], ALL(customer_segm
 excel-sql-powerbi-online-retail-rfm/
 ├── README.md
 ├── excel/
-│   └── Online_Retail_RFM.xlsx
+│   └── Online_Retail_RFM.xlsb
 ├── sql/
 │   ├── queries.sql
 │   ├── Query_Results.pdf
