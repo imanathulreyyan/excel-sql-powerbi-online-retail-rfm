@@ -91,7 +91,7 @@ Notes:
 
 ## 📊 Stage 1: Excel
 
-File: [`excel/Online_Retail_RFM.xlsx`](excel/Online_Retail_RFM.xlsx)
+File: [`excel/Online_Retail_RFM.xlsb`](excel/Online_Retail_RFM.xlsb)
 
 | Sheet | Purpose |
 |---|---|
